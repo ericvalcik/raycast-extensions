@@ -448,14 +448,14 @@
     "mathjs": "^11.8.2",
     "run-applescript": "^6.1.0",
     "svgo": "^3.0.2",
-    "tar": "^6.2.0"
+    "tar": "^8.0.2"
   },
   "devDependencies": {
     "@types/node": "18.8.3",
     "@types/react": "18.0.9",
     "@types/tar": "^6.1.11",
-    "@typescript-eslint/eslint-plugin": "^5.0.0",
-    "@typescript-eslint/parser": "^5.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "eslint": "^7.32.0",
     "eslint-config-prettier": "^8.3.0",
     "prettier": "^2.5.1",
